@@ -23,17 +23,6 @@ An end-to-end Corporate Brain AI Assistant built with Retrieval-Augmented Genera
 - **User Interface:** Streamlit & Python-Telegram-Bot API
 
 ---
-
-## Project Structure
-
-```text
-├── app_genai.py          # Streamlit UI powered by Google Gemini API
-├── app_phi3_pymupdf.py   # Streamlit UI powered by local Ollama (Phi3)
-├── bot_ai_assist_tele.py # Telegram Bot integration script
-├── .gitignore            # Ignored database storage and raw PDF assets
-└── README.md             # Project documentation
-
-
 ## Installation & Local Setup
 1. Install Dependencies
 Ensure you have Python installed, then run:
@@ -45,9 +34,21 @@ Replace YOUR_TELEGRAM_BOT_TOKEN_HERE with your actual Telegram Token.
 Replace YOUR_GOOGLE_GEMINI_API_KEY_HERE with your Gemini API Key.
 
 3. Running the Applications
+```text
 -- To launch the Web Dashboard:
 # streamlit run app_genai.py
 
 -- To launch the Telegram Bot:
 # python bot_ai_assist_tele.py
+```
+
+---
+## Project Structure
+
+```text
+├── app_genai.py          # Streamlit UI powered by Google Gemini API
+├── app_phi3_pymupdf.py   # Streamlit UI powered by local Ollama (Phi3)
+├── bot_ai_assist_tele.py # Telegram Bot integration script
+├── .gitignore            # Ignored database storage and raw PDF assets
+└── README.md             # Project documentation
 
