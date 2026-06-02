@@ -26,12 +26,12 @@ An end-to-end Corporate Brain AI Assistant built with Retrieval-Augmented Genera
 ## Installation & Local Setup
 1. Install Dependencies
 Ensure you have Python installed, then run:
-pip install streamlit langchain langchain-community langchain-ollama langchain-core pymupdf chromadb python-telegram-bot
+- pip install streamlit langchain langchain-community langchain-ollama langchain-core pymupdf chromadb python-telegram-bot
 
 2. Environment Configuration
 Make sure to configure your API keys inside the respective application scripts before executing:
-Replace YOUR_TELEGRAM_BOT_TOKEN_HERE with your actual Telegram Token.
-Replace YOUR_GOOGLE_GEMINI_API_KEY_HERE with your Gemini API Key.
+- Replace YOUR_TELEGRAM_BOT_TOKEN_HERE with your actual Telegram Token.
+- Replace YOUR_GOOGLE_GEMINI_API_KEY_HERE with your Gemini API Key.
 
 3. Running the Applications
 ```text
