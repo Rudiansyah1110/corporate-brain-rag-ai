@@ -1,0 +1,14 @@
+# Abaikan folder database lokal
+chroma_db_storage/
+
+# Abaikan file PDF dataset yang diupload
+core_dataset/
+*.pdf
+
+# Abaikan file virtual environment jika ada
+venv/
+.env
+
+# Abaikan cache python
+__pycache__/
+*.pyc
